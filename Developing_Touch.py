@@ -1,6 +1,7 @@
 # Path: yes > more > body > feel
 
 from You_Exist_Imports import *
+import You_Exist_Imports as you
 
 ####                  #####             ##         #    ##############
 #   ##              ##     ##           # #        #    #
@@ -488,7 +489,7 @@ for i, sentence in enumerate(story):
                                 for i, sentence in enumerate(story):
                                     p(sentence)
 
-                                if confidence > 3: # it fights back
+                                if you.confidence > 3: # it fights back
                                     story = ["Before you can, however, it quickly shifts to the side and launches an attack at you.",
                                              "You feel a blunt force strike your body.", "Fortunately for you, your reinforced skin easily shakes it off, and you barely feel any pain.",
                                              "Clearly this was an act of self-defence from the existence, but not a very effective one at that.",
@@ -557,7 +558,7 @@ for i, sentence in enumerate(story):
                                                         wait()
                                                         die("Developing_Touch/fights-back/quit")
 
-                                elif confidence < 4 and charisma > -1: # it runs away
+                                elif you.confidence < 4 and you.charisma > -1: # it runs away
                                     story = ["Before you connect, it dashes away in a desperate attempt for survival.",
                                              "Your glee only grows; now you can make it a chase, toy with your food.",
                                              "You follow slightly behind it, making it appear as if you are struggling to catch up.",
@@ -621,7 +622,7 @@ for i, sentence in enumerate(story):
                                                         wait()
                                                         die("Developing_Touch/runs-away/quit")
 
-                                elif confidence < 4 and charisma < 0: # it gives up
+                                elif you.confidence < 4 and you.charisma < 0: # it gives up
                                     story = ["It doesn't move as your strengthened body connects with a thud, the power from your hit reverberating up your limb.",
                                              "It slides back and remains frozen, the rise and fall of its breath the only indication of life.",
                                              "Although you're committed to preying on it, something feels... wrong.",
